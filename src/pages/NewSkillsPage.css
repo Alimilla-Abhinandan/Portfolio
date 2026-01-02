@@ -1,0 +1,134 @@
+.light {
+  --skill-background-color: #f7f5fb;
+  --skill-card-bg: #ffffff;
+  --skill-text: #000000;
+  --skill-accent: #ff5823;
+  --skill-dot: #4caf50;
+  --skill-shadow: rgba(0, 0, 0, 0.05);
+}
+
+.dark {
+  --skill-background-color: #1c2541;
+  --skill-card-bg: #111e3b;
+  --skill-text: #ffffff;
+  --skill-accent: #ff5823;
+  --skill-dot: #4caf50;
+  --skill-shadow: rgba(0, 0, 0, 0.2);
+}
+
+#my_skill {
+  min-height: 100vh;
+  padding: 100px 0;
+  background: var(--skill-background-color);
+  width: 100%;
+}
+
+.skills_header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.skills_header h2 {
+  font-size: 42px;
+  color: var(--skill-text);
+  margin-bottom: 15px;
+}
+
+.skills_header span {
+  color: var(--skill-accent);
+}
+
+.skills_header p {
+  font-size: 18px;
+  color: var(--skill-text);
+  opacity: 0.7;
+  max-width: 800px;
+}
+
+.skills_container_main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.skill_category_card {
+  background: var(--skill-card-bg);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px var(--skill-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.skill_category_card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px var(--skill-shadow);
+}
+
+.category_header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid rgba(255, 88, 35, 0.1);
+  padding-bottom: 15px;
+}
+
+.category_icon {
+  font-size: 28px;
+}
+
+.category_header h3 {
+  font-size: 22px;
+  color: var(--skill-accent);
+  margin: 0;
+}
+
+.skills_list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.skill_item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill_dot {
+  width: 8px;
+  height: 8px;
+  background: var(--skill-dot);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.skill_item span {
+  font-size: 16px;
+  color: var(--skill-text);
+  line-height: 1.4;
+}
+
+@media screen and (max-width: 768px) {
+  .skills_container_main {
+    grid-template-columns: 1fr;
+    width: 95%;
+  }
+
+  .my_skills h2 {
+    font-size: 32px;
+  }
+
+  .skill_category_card {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,137 @@
+.light {
+  --educ-background-color: #f7f5fb;
+  --educ-container-color: #ffffff;
+  --educ-shadow: rgba(0, 0, 0, 0.05);
+  --educ-text-color: #000000;
+}
+
+.dark {
+  --educ-background-color: #1c2541;
+  --educ-container-color: #111e3b;
+  --educ-shadow: rgba(0, 0, 0, 0.2);
+  --educ-text-color: #ffffff;
+}
+
+.educ_container {
+  background-color: var(--educ-background-color);
+  padding: 80px 0 120px 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section_header {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.section_header h2 {
+  font-size: 42px;
+  color: var(--educ-text-color);
+  white-space: nowrap;
+}
+
+.section_header h2 span {
+  color: #ff5823;
+}
+
+.section_header p {
+  font-size: 18px;
+  color: var(--educ-text-color);
+  opacity: 0.7;
+  margin-top: 15px;
+}
+
+.educ_div_section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 90%;
+  max-width: 1000px;
+}
+
+.educ_card {
+  background: var(--educ-container-color);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.educ_card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+}
+
+.educ_card_inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.educ_logo_container {
+  flex-shrink: 0;
+  width: 120px;
+  height: 120px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.educ_logo_container img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.educ_details {
+  flex-grow: 1;
+}
+
+.educ_header_info h3 {
+  font-size: 26px;
+  margin-bottom: 8px;
+  color: var(--educ-text-color);
+}
+
+.educ_header_info h4 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ff5823;
+  margin-bottom: 5px;
+}
+
+.time_period {
+  font-size: 15px;
+  font-weight: 600;
+  color: #4caf50;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.educ_desc {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--educ-text-color);
+  opacity: 0.8;
+}
+
+@media screen and (max-width: 768px) {
+  .educ_card_inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .educ_logo_container {
+    margin: 0 auto;
+  }
+}
