@@ -51,8 +51,8 @@
   width: 90%;
   max-width: 1200px;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-  gap: 40px;
+  grid-template-columns: repeat(auto-fill, minmax(min(350px, 100%), 1fr));
+  gap: 30px;
 }
 
 .project_card {
@@ -171,8 +171,25 @@
 }
 
 @media screen and (max-width: 768px) {
+  .work_page {
+    padding: 60px 0;
+  }
+
+  .proj_header_main h2 {
+    font-size: clamp(28px, 6vw, 36px);
+  }
+
   .project_grid {
     grid-template-columns: 1fr;
     width: 95%;
+    gap: 25px;
+  }
+
+  .project_content {
+    padding: 20px;
+  }
+
+  .project_content h3 {
+    font-size: 20px;
   }
 }

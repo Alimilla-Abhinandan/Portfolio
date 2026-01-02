@@ -55,7 +55,7 @@
 
 h2 {
   margin: 10px;
-  font-size: 42px;
+  font-size: clamp(28px, 6vw, 42px);
 }
 
 h2 span {
@@ -72,10 +72,11 @@ h2 span {
 
 .my_info p {
   width: 96%;
-  margin: 3px;
-  font-size: 18px;
+  margin: 0 auto;
+  font-size: clamp(15px, 4vw, 18px);
   color: var(--about-text-color);
-  padding: 2px 15px 20px 15px;
+  padding: 10px 15px 20px 15px;
+  line-height: 1.6;
 }
 
 h4 {
@@ -130,20 +131,24 @@ h4 span {
 
 @media screen and (max-width: 925px) {
   .my_img img {
-    width: 500px;
+    width: 90%;
+    max-width: 500px;
+    height: auto;
   }
 
   .my_img {
     width: 100%;
-    margin: 0;
+    margin: 20px 0;
   }
 
   .container_01 {
     flex-direction: column;
+    margin: 10px 0;
   }
 
   .my_info {
     width: 100%;
+    text-align: center;
   }
 }
 

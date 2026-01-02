@@ -18,4 +18,9 @@
   --toast-shadow: #9c9c9ce3;
   --toast-success: #0cbfae;
   --loader-color: #0cbfae;
+
+  /* Breakpoints */
+  --mobile-breakpoint: 480px;
+  --tablet-breakpoint: 768px;
+  --laptop-breakpoint: 1024px;
 }

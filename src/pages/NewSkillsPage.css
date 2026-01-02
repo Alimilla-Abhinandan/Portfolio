@@ -53,7 +53,7 @@
   max-width: 1200px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(350px, 100%), 1fr));
   gap: 30px;
 }
 
@@ -119,16 +119,25 @@
 }
 
 @media screen and (max-width: 768px) {
+  #my_skill {
+    padding: 60px 0;
+  }
+
   .skills_container_main {
     grid-template-columns: 1fr;
     width: 95%;
+    gap: 20px;
   }
 
-  .my_skills h2 {
-    font-size: 32px;
+  .skills_header h2 {
+    font-size: clamp(28px, 6vw, 36px);
   }
 
   .skill_category_card {
     padding: 20px;
+  }
+
+  .category_header h3 {
+    font-size: 18px;
   }
 }
